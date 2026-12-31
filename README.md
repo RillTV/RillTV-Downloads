@@ -4,7 +4,7 @@ Watch Twitch, Kick and YouTube side by side, save favorite streams and dock Molt
 
 [Download RillTV for Windows](https://github.com/RillTV/RillTV-Downloads/releases)
 
-## Install
+## Install on Windows 11 x64
 
 1. Download **RillTV-Setup-x64.exe** from the newest release. Windows may warn that the publisher is unknown because these builds are unsigned.
 2. Choose where to install the app and where to keep your data. The defaults are `%LOCALAPPDATA%\Programs\RillTV` and `%LOCALAPPDATA%\RillTV`. Desktop and Start menu shortcuts are optional.
