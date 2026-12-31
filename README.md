@@ -1,1 +1,23 @@
-# RillTV-Downloads
+# RillTV for Windows x64
+
+Watch Twitch, Kick and YouTube side by side, save favorite streams and dock Moltorino chat alongside your player.
+
+[Download RillTV for Windows](https://github.com/RillTV/RillTV-Downloads/releases)
+
+## Install
+
+1. Download **RillTV-Setup-x64.exe** from the newest release. Windows may warn that the publisher is unknown because these builds are unsigned.
+2. Choose where to install the app and where to keep your data. The defaults are `%LOCALAPPDATA%\Programs\RillTV` and `%LOCALAPPDATA%\RillTV`. Desktop and Start menu shortcuts are optional.
+3. On the last screen, choose which download pages to open. RillTV requires [Microsoft Edge WebView2 Evergreen](https://developer.microsoft.com/microsoft-edge/webview2/). [Moltorino](https://moltorino.com/) is optional for chat. Setup opens the selected pages in your browser and provides a guide with your folder paths. For chat, keep Moltorino7.exe and its companion files together in the Moltorino subfolder of your RillTV installation.
+
+For manual installation, extract the entire **Windows-x64.zip** into its own folder. Keep **RillTV.exe** and **RillTV.Update.exe** together. You can replace startup.wav with your own sound.
+
+## Updates
+
+Setup checks GitHub for the newest compatible Windows package. RillTV checks this public release feed on startup, including pre-releases. You can also check in Settings. When an update is available, choose **Install and restart** to update the application in place. The updater verifies the ZIP against the SHA-256 digest from GitHub and preserves your data folder and startup sound.
+
+## Verify a download
+
+Run `Get-FileHash .\RillTV-Setup-x64.exe -Algorithm SHA256` in PowerShell in your download folder. Compare the result with the corresponding line in **SHA256SUMS.txt** on the release page. For a ZIP, substitute its filename.
+
+This repository hosts downloads and documentation. GitHub's automatic source archives contain the download repository documentation only. RillTV is an independent project. Third-party names and assets belong to their respective owners.
