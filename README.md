@@ -1,6 +1,17 @@
-# RillTV for Windows x64
+![RillTV](docs/images/RillTV-Splash.png)
 
-Watch Twitch, Kick and YouTube side by side, save favorite streams and dock Moltorino chat alongside your player.
+Watch Twitch, Kick and YouTube all in one client on Windows 11 x64.
+
+Dock Moltorino chat beside a stream.
+
+combine up to four players in a tab.
+
+PiP a player above another window.
+
+
+![RillTV with Moltorino docked on the left](docs/images/chat.png)
+
+
 
 [Download RillTV for Windows](https://github.com/RillTV/RillTV-Downloads/releases)
 
@@ -10,7 +21,18 @@ Watch Twitch, Kick and YouTube side by side, save favorite streams and dock Molt
 2. Choose where to install the app and where to keep your data. The defaults are `%LOCALAPPDATA%\Programs\RillTV` and `%LOCALAPPDATA%\RillTV`. Desktop and Start menu shortcuts are optional.
 3. On the last screen, choose which download pages to open. RillTV requires [Microsoft Edge WebView2 Evergreen](https://developer.microsoft.com/microsoft-edge/webview2/). [Moltorino](https://moltorino.com/) is optional for chat. Setup opens the selected pages in your browser and provides a guide with your folder paths. For chat, keep Moltorino7.exe and its companion files together in the Moltorino subfolder of your RillTV installation.
 
+## Manual Install Guide
 For manual installation, extract the entire **Windows-x64.zip** into its own folder. Keep **RillTV.exe** and **RillTV.Update.exe** together. You can replace startup.wav with your own sound.
+
+After installing Moltorino, Create a new folder in the same folder you extracted **RillTV.exe** Named **Moltorino** move the all files from **C:\Users\YourUser\AppData\Local\MoltoBenne.Moltorino7\current** (or wherever you installed it to) to the newly created **Moltorino** folder in your RillTV install folder .
+
+## Required downloads
+
+| Component | Download |
+| --- | --- |
+| RillTV on Windows 11 x64 | [Newest Version](https://github.com/RillTV/RillTV-Downloads/releases) |
+| WebView2 Evergreen Runtime | [Microsoft download](https://developer.microsoft.com/microsoft-edge/webview2/#download) if missing |
+| Moltorino for Integrated Chat (Without this you will not be able to chat or see chat. Moltorino is currently the only supported client for chat as it had the features required.) | [Moltorino Official Download](https://moltorino.com/download) |
 
 ## Updates
 
