@@ -10,8 +10,15 @@ PiP a player above another window.
 
 
 ![RillTV with Moltorino docked on the left](docs/images/chat.png) 
-(This image is outdated and will be updated soon.)
 
+
+## Layouts
+
+These examples use fictional chat tabs and illustrated streams. Controls may differ.
+
+![Two equal players](docs/images/split.png)
+![One main player and two stacked players](docs/images/triple.png)
+![Layout picker](docs/images/layouts.png)
 
 [Download RillTV for Windows](https://github.com/RillTV/RillTV-Downloads/releases)
 
