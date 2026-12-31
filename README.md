@@ -51,6 +51,11 @@ Run `Get-FileHash .\RillTV-Setup-x64.exe -Algorithm SHA256` in PowerShell in you
 
 ## Credits
 
+- **Stream playback** — [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) by Microsoft provides the browser engine for Twitch, Kick and YouTube.
+- **Integrated chat** — RillTV docks [Moltorino](https://github.com/EEVA-inc/Moltorino), a separately installed chat client by EEVA based on [Chatterino](https://github.com/Chatterino/chatterino2).
+- **Windows installer** — [Inno Setup](https://jrsoftware.org/isinfo.php) by Jordan Russell and Martijn Laan powers the installer and uninstaller.
+- **Rust libraries** — RillTV uses [windows-rs](https://github.com/microsoft/windows-rs), [webview2-rs](https://github.com/wravery/webview2-rs), [Serde JSON](https://github.com/serde-rs/json) and [RustCrypto’s SHA-2 library](https://github.com/RustCrypto/hashes/tree/master/sha2).
+
 For individual copyright and license notices, see `THIRD-PARTY.txt`, `NOTICES.txt` and the `licenses` folder in the [Windows ZIP](https://github.com/RillTV/RillTV-Downloads/releases/latest).
 
 This repository hosts downloads and documentation. GitHub's automatic source archives contain the download repository documentation only. RillTV is an independent project. Third-party names and assets belong to their respective owners.
