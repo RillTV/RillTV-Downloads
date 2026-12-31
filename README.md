@@ -28,12 +28,17 @@ These examples use fictional chat tabs and illustrated streams. Controls may dif
 
 1. Download **RillTV-Setup-x64.exe** from the newest release. Windows may warn that the publisher is unknown because these builds are unsigned.
 2. Choose where to install the app and where to keep your data. The defaults are `%LOCALAPPDATA%\Programs\RillTV` and `%LOCALAPPDATA%\RillTV`. Desktop and Start menu shortcuts are optional.
-3. On the last screen, choose which download pages to open. RillTV requires [Microsoft Edge WebView2 Evergreen](https://developer.microsoft.com/microsoft-edge/webview2/). [Moltorino](https://moltorino.com/) is optional for chat. Setup opens the selected pages in your browser and provides a guide with your folder paths. For chat, keep Moltorino7.exe and its companion files together in the Moltorino subfolder of your RillTV installation.
+3. On the last screen, choose which download pages to open. RillTV requires [Microsoft Edge WebView2 Evergreen](https://developer.microsoft.com/microsoft-edge/webview2/). [Moltorino](https://moltorino.com/) is optional for chat. Setup opens the selected pages in your browser and provides a guide with your folder paths.
 
 ## Manual Install Guide
 For manual installation, extract the entire **Windows-x64.zip** into its own folder. Keep **RillTV.exe** and **RillTV.Update.exe** together. You can replace startup.wav with your own sound.
 
-After installing Moltorino, Create a new folder in the same folder you extracted **RillTV.exe** Named **Moltorino** move the all files from **C:\Users\YourUser\AppData\Local\MoltoBenne.Moltorino7\current** (or wherever you installed it to) to the newly created **Moltorino** folder in your RillTV install folder .
+## Set up Moltorino chat
+
+1. Install [Moltorino](https://moltorino.com/download), then close Moltorino and RillTV.
+2. Paste `%LOCALAPPDATA%\MoltoBenne.Moltorino7\current` into File Explorer. The default folder is `C:\Users\YOURUSER\AppData\Local\MoltoBenne.Moltorino7\current`, where `YOURUSER` stands for your Windows profile folder name.
+3. Open the folder containing `RillTV.exe` in a second window. Beta 21 Setup creates a **Moltorino** folder there. For a ZIP install or an older build, create it if missing.
+4. Copy everything **inside** `current` into **Moltorino**. Leave the originals in place. Check that `Moltorino\Moltorino7.exe` exists directly under your RillTV installation, then launch RillTV.
 
 ## Required downloads
 
