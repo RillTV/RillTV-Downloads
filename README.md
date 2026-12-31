@@ -9,8 +9,8 @@ combine up to four players in a tab.
 PiP a player above another window.
 
 
-![RillTV with Moltorino docked on the left](docs/images/chat.png)
-
+![RillTV with Moltorino docked on the left](docs/images/chat.png) 
+(This image is outdated and will be updated soon.)
 
 
 [Download RillTV for Windows](https://github.com/RillTV/RillTV-Downloads/releases)
