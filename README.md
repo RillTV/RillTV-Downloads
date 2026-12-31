@@ -1,6 +1,6 @@
 ![RillTV](docs/images/RillTV-Splash.png)
 
-Watch Twitch, Kick and YouTube all in one client on Windows 11 x64.
+Watch Twitch, Kick and YouTube all in one client on Windows 10 or 11 x64.
 
 Dock Moltorino chat beside a stream.
 
@@ -22,7 +22,9 @@ These examples use fictional chat tabs and illustrated streams. Controls may dif
 
 [Download RillTV for Windows](https://github.com/RillTV/RillTV-Downloads/releases)
 
-## Install on Windows 11 x64
+## Install on Windows 10 or 11 x64
+
+**Windows 10 is open for testing.** Use Beta 20 Setup or newer on Windows 10 version 1703 (build 15063) or later. Run `winver` to check your build. Earlier installers require Windows 11.
 
 1. Download **RillTV-Setup-x64.exe** from the newest release. Windows may warn that the publisher is unknown because these builds are unsigned.
 2. Choose where to install the app and where to keep your data. The defaults are `%LOCALAPPDATA%\Programs\RillTV` and `%LOCALAPPDATA%\RillTV`. Desktop and Start menu shortcuts are optional.
@@ -37,7 +39,7 @@ After installing Moltorino, Create a new folder in the same folder you extracted
 
 | Component | Download |
 | --- | --- |
-| RillTV on Windows 11 x64 | [Newest Version](https://github.com/RillTV/RillTV-Downloads/releases) |
+| RillTV on Windows 10 or 11 x64 | [Newest Version](https://github.com/RillTV/RillTV-Downloads/releases) |
 | WebView2 Evergreen Runtime | [Microsoft download](https://developer.microsoft.com/microsoft-edge/webview2/#download) if missing |
 | Moltorino for Integrated Chat (Without this you will not be able to chat or see chat. Moltorino is currently the only supported client for chat as it had the features required.) | [Moltorino Official Download](https://moltorino.com/download) |
 
