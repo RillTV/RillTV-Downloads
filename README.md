@@ -49,4 +49,16 @@ Setup checks GitHub for the newest compatible Windows package. RillTV checks thi
 
 Run `Get-FileHash .\RillTV-Setup-x64.exe -Algorithm SHA256` in PowerShell in your download folder. Compare the result with the corresponding line in **SHA256SUMS.txt** on the release page. For a ZIP, substitute its filename.
 
+## Credits
+
+Thanks to the people behind the projects that make RillTV possible.
+
+- **Stream playback** — [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) provides the browser engine for Twitch, Kick and YouTube. RillTV includes Microsoft’s loader and uses the separately installed Evergreen Runtime.
+- **Integrated chat** — [Moltorino](https://github.com/EEVA-inc/Moltorino) by EEVA and contributors builds on [Chatterino](https://github.com/Chatterino/chatterino2). RillTV docks the separately installed chat client. Thanks also to the [Chatterino browser integration](https://github.com/Chatterino/chatterino-browser-ext) contributors and the Rill contributors behind Rill Tab Sync.
+- **Windows installer** — [Inno Setup](https://jrsoftware.org/isinfo.php) by Jordan Russell and Martijn Laan powers the setup wizard and uninstaller.
+- **Rust libraries** — Thanks to the maintainers of [windows-rs](https://github.com/microsoft/windows-rs), [webview2-rs](https://github.com/wravery/webview2-rs), [Serde JSON](https://github.com/serde-rs/json) and [RustCrypto](https://github.com/RustCrypto/hashes).
+- **Optional extensions** — [AdGuard Browser Extension](https://github.com/AdguardTeam/AdguardBrowserExtension) and [AdGuard Extra](https://github.com/AdguardTeam/AdGuardExtra) are projects of Adguard Software Limited and contributors. Both are available separately.
+
+For individual copyright and license notices, see `THIRD-PARTY.txt`, `NOTICES.txt` and the `licenses` folder in the [Windows ZIP](https://github.com/RillTV/RillTV-Downloads/releases/latest).
+
 This repository hosts downloads and documentation. GitHub's automatic source archives contain the download repository documentation only. RillTV is an independent project. Third-party names and assets belong to their respective owners.
