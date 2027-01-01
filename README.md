@@ -48,6 +48,16 @@ For manual installation, extract the entire **Windows-x64.zip** into its own fol
 | WebView2 Evergreen Runtime | [Microsoft download](https://developer.microsoft.com/microsoft-edge/webview2/#download) if missing |
 | Moltorino for Integrated Chat (Without this you will not be able to chat or see chat. Moltorino is currently the only supported client for chat as it had the features required.) | [Moltorino Official Download](https://moltorino.com/download) |
 
+## Windows and playback
+
+Press **Ctrl+N** for a new window. Drag a tab away from the strip to open it in a separate window. Drop it onto another window’s tab strip to move it back. Right-click a tab to choose a destination. Split groups move together.
+
+Moltorino stays in its current window. Click **Dock** in a different window to move chat there. If you close the window holding chat, Moltorino detaches while other windows remain open.
+
+Open YouTube from a new tab or paste a video link. Videos and replays use the video title in the tab. Live streams use the channel name.
+
+When session restore is enabled, RillTV restores the tabs from the last window closed. Close other RillTV windows before installing an update.
+
 ## Updates
 
 Setup checks GitHub for the newest compatible Windows package. RillTV checks this public release feed on startup, including pre-releases. You can also check in Settings. When an update is available, choose **Install and restart** to update the application in place. The updater verifies the ZIP against the SHA-256 digest from GitHub and preserves your data folder and startup sound.
