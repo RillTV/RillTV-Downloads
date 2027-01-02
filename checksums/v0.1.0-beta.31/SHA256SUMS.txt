@@ -1,0 +1,2 @@
+d8e37d57e60d7a63cda43cc579220a13f9dcdf3b74252b0261adada3c543b2e7  RillTV-Setup-x64.exe
+887d3e88bc66425ae74154edc5b048c76589a3b12ff0af2b7a086842a3b63254  RillTV-Beta31-Windows-x64.zip
