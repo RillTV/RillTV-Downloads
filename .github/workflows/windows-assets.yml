@@ -1,0 +1,54 @@
+name: Verify and attach Windows packages
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        required: true
+        type: string
+      target:
+        required: true
+        type: string
+      installer:
+        required: true
+        type: string
+      portable:
+        required: true
+        type: string
+      draft:
+        description: Draft release ID (leave empty for verification only)
+        type: string
+permissions:
+  contents: write
+jobs:
+  upload:
+    if: github.repository == 'RillTV/RillTV-Downloads' && github.ref == 'refs/heads/main' && github.actor == 'RillTV' && github.triggering_actor == 'RillTV'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: RillTV/RillTV-Downloads
+      TAG: ${{ inputs.tag }}
+      TARGET: ${{ inputs.target }}
+      INSTALLER: ${{ inputs.installer }}
+      PORTABLE: ${{ inputs.portable }}
+      DRAFT: ${{ inputs.draft }}
+    steps:
+      - name: Check signed manifest and both packages before upload
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[a-zA-Z0-9.-]+)?$ ]]
+          for hash in "$TARGET" "$INSTALLER" "$PORTABLE"; do [[ "$hash" =~ ^[a-f0-9]{40}$ ]]; done
+          api="repos/$GH_REPO"
+          gh api "$api/commits/$TARGET" | jq -e '.author.login=="RillTV" and .commit.verification.verified'
+          gh api "$api/compare/$TARGET...main" --jq .status | grep -Ex 'ahead|identical'
+          gh api "$api/contents/checksums/$TAG/SHA256SUMS.txt?ref=$TARGET" --jq .content | base64 -d > SHA256SUMS.txt
+          zip=$(awk 'NR==2{print $2}' SHA256SUMS.txt)
+          [[ "$zip" =~ ^RillTV-[a-zA-Z0-9.-]+-Windows-x64\.zip$ ]]
+          gh api "$api/git/blobs/$INSTALLER" -H 'Accept: application/vnd.github.raw+json' > RillTV-Setup-x64.exe
+          gh api "$api/git/blobs/$PORTABLE" -H 'Accept: application/vnd.github.raw+json' > "$zip"
+          sha256sum RillTV-Setup-x64.exe "$zip" | diff - SHA256SUMS.txt
+          if [[ -n "$DRAFT" ]]; then
+            [[ "$DRAFT" =~ ^[0-9]+$ ]]
+            gh api "$api/releases/$DRAFT" | jq -e '.draft and .author.login=="RillTV" and .tag_name==env.TAG and .target_commitish==env.TARGET and (.assets|length)==0'
+            gh release upload "$TAG" RillTV-Setup-x64.exe "$zip" SHA256SUMS.txt
+          fi
